@@ -1,0 +1,132 @@
+<div class="container mt-5">
+  <div class="row gx-5">
+    
+    <div class="col-md-6 mb-4">
+      <div class="card border-0">
+        <div class="bg-light rounded-4 p-4 mb-3 text-center">
+          <img src="{{ product.image }}" class="img-fluid" style="max-height: 500px; object-fit: contain;" alt="Protein Tub">
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-2">
+          <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-muted">Supplements</a></li>
+          <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-muted">Whey Protein</a></li>
+        </ol>
+      </nav>
+
+      <h1 class="display-6 fw-bold mb-1">{{ product.name }}</h1>
+      <p class="text-muted mb-3">Premium Grass-Fed Whey Isolate</p>
+      
+      <div class="d-flex align-items-center mb-3">
+        <div class="text-warning me-2">
+          <i class="bi bi-star-fill">★</i>
+          <i class="bi bi-star-fill">★</i>
+          <i class="bi bi-star-fill">★</i>
+          <i class="bi bi-star-fill">★</i>
+          <i class="bi bi-star-half">★</i>
+        </div>
+        <span class="fw-bold me-2">4.8</span>
+        <span class="text-muted fs-6">(2,450 Verified Reviews)</span>
+      </div>
+
+      <div class="row g-2 mb-4">
+        <div class="col-3">
+          <div class="border rounded-3 p-2 text-center">
+            <div class="fw-bold">25g</div>
+            <small class="text-muted">Protein</small>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="border rounded-3 p-2 text-center">
+            <div class="fw-bold">5.5g</div>
+            <small class="text-muted">BCAAs</small>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="border rounded-3 p-2 text-center">
+            <div class="fw-bold">1g</div>
+            <small class="text-muted">Sugar</small>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="border rounded-3 p-2 text-center">
+            <div class="fw-bold">120</div>
+            <small class="text-muted">Cals</small>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-4">
+
+      <div class="mb-4">
+        <label class="form-label fw-bold">Select Flavor:</label>
+        <div class="d-flex gap-2 flex-wrap">
+          <button class="btn btn-outline-dark btn-sm active">Double Rich Chocolate</button>
+          <button class="btn btn-outline-dark btn-sm">Vanilla Bean</button>
+          <button class="btn btn-outline-dark btn-sm">Strawberry Cream</button>
+        </div>
+      </div>
+
+      <div class="mb-4">
+        <label class="form-label fw-bold">Select Size:</label>
+        <div class="d-flex gap-2">
+          <div class="form-check border rounded px-3 py-2 flex-grow-1">
+            <input class="form-check-input" type="radio" name="size" id="size1" checked>
+            <label class="form-check-label" for="size1">2 lbs (28 Servings)</label>
+          </div>
+          <div class="form-check border rounded px-3 py-2 flex-grow-1">
+            <input class="form-check-input" type="radio" name="size" id="size2">
+            <label class="form-check-label" for="size2">5 lbs (70 Servings)</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="pricing-card p-4 bg-light rounded-4 mb-4">
+        <div class="d-flex align-items-baseline mb-2">
+          <span class="h1 fw-bold text-dark mb-0">${{ product.price }}</span>
+          <span class="text-decoration-line-through text-muted ms-3 fs-5">$89.99</span>
+          <span class="badge bg-success ms-auto">Save 25%</span>
+        </div>
+        <p class="text-primary small mb-0 fw-bold">
+          <i class="bi bi-truck"></i> Free Shipping on orders over $50
+        </p>
+      </div>
+
+      <div class="d-grid gap-2 d-md-flex">
+        <button class="btn btn-primary btn-lg px-5 py-3 fw-bold flex-grow-1" type="button">Add to Cart</button>
+        <button class="btn btn-outline-secondary btn-lg px-4" type="button">
+          <i class="bi bi-heart">❤️</i>
+        </button>
+      </div>
+
+      <div class="mt-5">
+        <ul class="nav nav-tabs" id="productTab" role="tablist">
+          <li class="nav-item">
+            <button class="nav-link active fw-bold" data-bs-toggle="tab" type="button">Benefits</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link fw-bold" data-bs-toggle="tab" type="button">Ingredients</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link fw-bold" data-bs-toggle="tab" type="button">Usage</button>
+          </li>
+        </ul>
+        <div class="tab-content p-3 border border-top-0 rounded-bottom">
+          <div class="tab-pane fade show active pt-2">
+            <p>{{ product.description }}</p>
+            <ul class="small text-muted">
+              <li>Fast-absorbing protein to fuel muscle recovery.</li>
+              <li>Gluten-free and Lab-tested for purity.</li>
+              <li>No artificial fillers or banned substances.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

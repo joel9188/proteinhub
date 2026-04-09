@@ -1,0 +1,56 @@
+<nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom py-3">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" routerLink="">
+      
+      <span class="ms-2 fw-black text-uppercase ls-1 d-none d-sm-inline" style="font-family: 'Oswald', sans-serif;">NitroFuel</span>
+    </a>
+
+    
+
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <form class="d-flex mx-auto mt-3 mt-lg-0 col-lg-5 position-relative">
+        <input class="form-control bg-light border-0 ps-5 py-2 rounded-pill shadow-sm-inset" type="search" placeholder="Find your flavor (Whey, Isolate...)" aria-label="Search">
+        <span class="position-absolute top-50 start-0 translate-middle-y ps-3 text-muted">
+          <i class="bi bi-search"></i>
+        </span>
+      </form>
+
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item px-2">
+          <a class="nav-link fw-bold text-uppercase" routerLink="" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+        </li>
+        <li class="nav-item px-2">
+          <a class="nav-link fw-bold text-uppercase" routerLink="/product" routerLinkActive="active">Shop All</a>
+        </li>
+        <li class="nav-item px-2">
+          <a class="nav-link fw-bold text-uppercase" routerLink="/contact" routerLinkActive="active">Contact</a>
+        </li>
+        
+        <li class="nav-item d-none d-lg-block px-3">
+          <div class="vr h-100 opacity-25"></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<style>
+
+  .navbar-nav .nav-link {
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    color: #333;
+    transition: color 0.2s;
+  }
+  .navbar-nav .nav-link.active {
+    color: #0d6efd !important; 
+    border-bottom: 2px solid #0d6efd;
+  }
+  .ls-1 { letter-spacing: 1.5px; }
+  .fw-black { font-weight: 900; }
+  .shadow-sm-inset { box-shadow: inset 0 1px 2px rgba(0,0,0,0.075); }
+</style>
